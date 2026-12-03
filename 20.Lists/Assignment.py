@@ -49,3 +49,16 @@
 # q.sort()
 # print(q)
 
+# #13
+# a=[[11,12,13],
+#    [21,22,23]]
+# print(a[1][0])
+
+# #14
+# a=[[1,2,3],
+#    [4,5,6]]
+# for i in range(len(a)):
+#     sum=0
+#     for j in range(len(a[i])):
+#         sum=sum+a[i][j]
+#     print(sum)
