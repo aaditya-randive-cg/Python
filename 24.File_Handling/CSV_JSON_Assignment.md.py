@@ -70,17 +70,6 @@
 #     print("total", total)
 #     print("average",(average))
 
-# #7
-# import csv
-
-# with open("students.2csv", "r", newline="") as infile:
-#     reader = csv.reader(infile)
-#     with open("passed.csv", "w", newline="") as outfile:
-#         writer = csv.writer(outfile)
-
-#         for row in reader:
-#             if int(row[1]) >= 40:
-#                 writer.writerow(row)
 
 # #8
 # import csv
