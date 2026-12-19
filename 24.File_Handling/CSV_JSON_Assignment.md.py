@@ -62,13 +62,10 @@
 #         total = total + int(row[1])
 #         count = count + 1
 
-# if count == 0:
-#     print("no  records")
-# else:
 #     average = total / count
 
-#     print("total", total)
-#     print("average",(average))
+#     print(total)
+#     print(average)
 
 
 # #8
@@ -89,4 +86,40 @@
 # if found == False:
 #     print("Product not")
 
-#9
+# #9
+# import json
+
+# with open("students.json", "r", encoding="utf-8") as file:
+#     data = json.load(file)
+# if len(data) == 0:
+#     print("No students found")
+# else:
+#     highest = 0
+
+   
+#     for student in data:
+#         if student["marks"] > highest:
+#             highest = student["marks"]
+# print(highest)
+
+
+
+#12
+import csv
+import json
+
+students = []
+
+with open("students.csv", "r", encoding="utf-8", newline="") as file:
+    reader = csv.DictReader(file)
+    print(reader)
+    for row in reader:
+        data = {
+            "name": row["name"],
+            "marks": int(row["marks"])
+        }
+
+        students.append(data)
+
+with open("students.json", "w", encoding="utf-8") as file:
+    json.dump(students, file, indent=4)
