@@ -104,22 +104,22 @@
 
 
 
-#12
-import csv
-import json
+# #12
+# import csv
+# import json
 
-students = []
+# students = []
 
-with open("students.csv", "r", encoding="utf-8", newline="") as file:
-    reader = csv.DictReader(file)
-    for row in reader:
-        print(row)
-        data = {
-            "name": row["name"],
-            "marks": int(row["marks"])
-        }
-        print(data)
-        students.append(data)
-print(students)
-with open("students.json", "w", encoding="utf-8") as file:
-    json.dump(students, file, indent=4)
+# with open("students.csv", "r", encoding="utf-8", newline="") as file:
+#     reader = csv.DictReader(file)
+#     for row in reader:
+#         print(row)
+#         data = {
+#             "name": row["name"],
+#             "marks": int(row["marks"])
+#         }
+#         print(data)
+#         students.append(data)
+# print(students)
+# with open("students.json", "w", encoding="utf-8") as file:
+#     json.dump(students, file, indent=4)
