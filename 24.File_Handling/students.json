@@ -1,5 +1,14 @@
 [
-    {"name": "Ravi", "marks": 85},
-    {"name": "Neha", "marks": 95},
-    {"name": "Amit", "marks": 95}
+    {
+        "name": "Rahul",
+        "marks": 85
+    },
+    {
+        "name": "Priya",
+        "marks": 92
+    },
+    {
+        "name": "Amit",
+        "marks": 76
+    }
 ]
